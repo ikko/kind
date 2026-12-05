@@ -19,8 +19,8 @@ category and its members can be modelled without defining a Python class for eac
 ([Kind vs type](docs/kind_vs_type.md)).
 
 **Status:**
-- pre-alpha, private (all rights reserved, see [LICENSE](LICENSE));
-- not published to PyPI (`Private :: Do Not Upload`);
+- alpha, (c) 2026 Miklós Béky, see MIT [LICENSE](LICENSE));
+- not yet published to PyPI (`Private :: Do Not Upload`);
 - Python 3.10–3.14.
 
 ## Install (from the checkout)
